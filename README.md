@@ -1,4 +1,5 @@
-![Hi There](https://i.imgur.com/o233A31.png)
+<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/655f24e8-38f7-467d-9dbf-6851a83f816e" />
+
 
 ### Hi there 👋
 
